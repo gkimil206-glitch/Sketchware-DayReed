@@ -1,0 +1,9 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+.kotlin/
+*.iml
+*.log
+hs_err_pid*
+java_pid*.hprof

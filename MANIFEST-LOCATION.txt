@@ -1,0 +1,11 @@
+AndroidManifest.xml untuk aplikasi Sketchware DayGreen
+
+File utama yang digunakan Gradle/Android Studio:
+app/src/main/AndroidManifest.xml
+
+Salinan kompatibilitas untuk IDE/file manager yang mencari manifest pada level lebih atas:
+AndroidManifest.xml
+app/AndroidManifest.xml
+
+Jika IDE meminta manifest, pilih app/src/main/AndroidManifest.xml.
+Jangan pindahkan file utama dari folder app/src/main.
